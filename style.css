@@ -1,0 +1,76 @@
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+#meals {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.meal {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.food-list {
+    list-style: none;
+    padding: 0;
+}
+
+.food-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    border-bottom: 1px dotted #ccc;
+}
+
+#add-food-section, #food-selection-section, #total-calories {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    margin-top: 20px;
+}
+
+#add-food-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#add-food-form input, #add-food-form select, #add-food-form button {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+#add-food-form button {
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+}
+
+#total-calories {
+    text-align: center;
+    font-size: 1.5rem;
+}

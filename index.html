@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoraggio Calorie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Monitoraggio Calorie Giornaliere</h1>
+    </header>
+    <main>
+        <div class="container">
+            <div id="meals">
+                <div class="meal" id="mattino">
+                    <h2>Mattino</h2>
+                    <ul class="food-list"></ul>
+                </div>
+                <div class="meal" id="spuntino-mattina">
+                    <h2>Spuntino</h2>
+                    <ul class="food-list"></ul>
+                </div>
+                <div class="meal" id="pranzo">
+                    <h2>Pranzo</h2>
+                    <ul class="food-list"></ul>
+                </div>
+                <div class="meal" id="merenda">
+                    <h2>Merenda</h2>
+                    <ul class="food-list"></ul>
+                </div>
+                <div class="meal" id="cena">
+                    <h2>Cena</h2>
+                    <ul class="food-list"></ul>
+                </div>
+            </div>
+
+            <div id="add-food-section">
+                <h2>Aggiungi Cibo</h2>
+                <form id="add-food-form">
+                    <label for="meal-select">Pasto:</label>
+                    <select id="meal-select" name="meal-select">
+                        <option value="mattino">Mattino</option>
+                        <option value="spuntino-mattina">Spuntino</option>
+                        <option value="pranzo">Pranzo</option>
+                        <option value="merenda">Merenda</option>
+                        <option value="cena">Cena</option>
+                    </select>
+                    <label for="food-name">Nome cibo:</label>
+                    <input type="text" id="food-name" name="food-name" required>
+                    <label for="calories">Calorie:</label>
+                    <input type="number" id="calories" name="calories" required>
+                    <button type="submit">Aggiungi Cibo</button>
+                </form>
+            </div>
+
+            <div id="food-selection-section">
+                <h2>Seleziona Cibo</h2>
+                <label for="food-database">Cibo dal database:</label>
+                <select id="food-database" name="food-database"></select>
+                <button id="add-selected-food">Aggiungi Selezionato</button>
+            </div>
+
+            <div id="total-calories">
+                <h2>Totale Calorie: <span id="total-calories-value">0</span></h2>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
